@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; --bg:#10141c; --panel:#171e29; --text:#f1f5f9; --muted:#9aa8ba; --accent:#f59e0b; --green:#35c77a; --border:#2c394a; }
+body { width:370px; margin:0; background:var(--bg); color:var(--text); font:14px/1.45 system-ui,-apple-system,Segoe UI,sans-serif; }
+.app { padding:18px; }
+.header { display:flex; align-items:center; gap:11px; margin-bottom:17px; }
+.brand-mark { width:42px; height:42px; display:grid; place-items:center; border-radius:12px; background:var(--accent); color:#17120a; font-weight:900; }
+h1 { font-size:16px; margin:0; } .subtitle { color:var(--muted); margin:2px 0 0; font-size:12px; }
+.phase { margin-left:auto; color:var(--accent); border:1px solid #72501a; border-radius:20px; padding:4px 8px; font-size:10px; font-weight:800; }
+.status-card,.section { background:var(--panel); border:1px solid var(--border); border-radius:13px; padding:14px; }
+.status-card { margin-bottom:13px; } .status-row { display:flex; align-items:center; gap:8px; }
+.status-dot { width:8px; height:8px; border-radius:50%; background:var(--green); box-shadow:0 0 0 4px #35c77a20; }
+.status-card p,.rule p { color:var(--muted); font-size:12px; margin:6px 0 0; }
+h2 { font-size:14px; margin:0 0 12px; }
+label { display:block; color:#c4cfdd; font-size:12px; margin:10px 0 5px; }
+input,select { width:100%; border:1px solid var(--border); border-radius:8px; background:#0f151e; color:var(--text); padding:9px 10px; outline:none; font:inherit; font-size:13px; }
+input:focus,select:focus { border-color:var(--accent); }
+.grid { display:grid; grid-template-columns:1fr 1.25fr; gap:10px; }
+.rule { display:flex; align-items:center; justify-content:space-between; gap:12px; border-top:1px solid var(--border); margin-top:13px; padding-top:12px; }
+.rule strong { font-size:12px; }
+.locked { color:var(--green); font-size:10px; font-weight:800; border:1px solid #286d4b; border-radius:20px; padding:4px 8px; }
+button { width:100%; margin-top:16px; padding:10px; border:0; border-radius:9px; background:var(--accent); color:#17120a; font-weight:800; cursor:pointer; }
+button:hover { filter:brightness(1.07); }
+.message { min-height:18px; margin:8px 0 0; color:var(--green); font-size:12px; }
+footer { display:flex; justify-content:space-between; color:var(--muted); font-size:11px; padding:13px 3px 0; }
+footer strong { color:#fbbf24; } .version { opacity:.7; }
+/* Phase 2 Additions */
+.status-box, .capture-box {
+  margin-top: 12px;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #30363d;
+  background: rgba(255, 255, 255, 0.03);
+  font-size: 12px;
+}
+
+.badge.connected {
+  color: #2ea043;
+  font-weight: 600;
+}
+
+.badge.disconnected {
+  color: #f85149;
+  font-weight: 600;
+}
+
+.capture-header {
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.capture-empty {
+  opacity: 0.75;
+}
+
+.code-preview {
+  margin-top: 8px;
+  padding: 8px;
+  max-height: 110px;
+  overflow: auto;
+  border-radius: 4px;
+  background: #0d1117;
+  color: #e6edf3;
+  font-size: 11px;
+  white-space: pre-wrap;
+}

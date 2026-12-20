@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LeetCode to GitHub</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>LeetCode → GitHub</h2>
+    <p class="subtitle">Phase 4: Auto-Sync &amp; README Tracker</p>
+
+    <div class="form-group">
+      <label for="username">GitHub Username</label>
+      <input type="text" id="username" placeholder="Enter GitHub username" />
+    </div>
+
+    <div class="form-group">
+      <label for="repo">Repository Name</label>
+      <input type="text" id="repo" placeholder="day-to-day" />
+    </div>
+
+    <div class="form-group">
+      <label for="branch">Branch</label>
+      <input type="text" id="branch" placeholder="main" />
+    </div>
+
+    <div class="form-group">
+      <label for="token">GitHub Personal Access Token</label>
+      <input type="password" id="token" placeholder="github_pat_... or ghp_..." />
+    </div>
+
+    <div class="checkbox-group">
+      <label>
+        <input type="checkbox" id="acceptedOnly" checked />
+        Accepted-only submissions
+      </label>
+      <label>
+        <input type="checkbox" id="difficultyFolders" checked />
+        Difficulty-wise folders (Easy / Medium / Hard)
+      </label>
+      <label>
+        <input type="checkbox" id="updateReadme" checked />
+        Auto-update README.md progress table
+      </label>
+    </div>
+
+    <button id="saveBtn">Save &amp; Verify GitHub Connection</button>
+
+    <div id="statusBox" class="status-box">
+      GitHub Status: <span id="ghStatus" class="badge disconnected">Not Connected</span>
+    </div>
+
+    <div id="captureBox" class="capture-box">
+      <div class="capture-header">Last Synced Submission</div>
+      <div id="captureDetails" class="capture-empty">
+        No Accepted submission synced yet.
+      </div>
+      <pre id="captureCode" class="code-preview" hidden></pre>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
